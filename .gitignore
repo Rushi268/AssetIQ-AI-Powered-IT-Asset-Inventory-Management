@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment variables (never commit real secrets)
+.env
+.env.local
+server/.env
+client/.env
+
+# Build output
+client/dist/
+client/dist-ssr/
+
+# Uploaded files (user-generated at runtime, not source code)
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor/OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# package-lock files are kept (see note in README), but if you prefer
+# not to track them, uncomment the next two lines:
+# client/package-lock.json
+# server/package-lock.json
